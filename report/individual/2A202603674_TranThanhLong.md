@@ -29,3 +29,22 @@
 
 ## CP3
 
+2 gate log ở trong evidence
+
+## CP4
+
+### PR check green
+
+![alt text](../../submission/evidence/cp4-pr-green.png)
+
+### Trace v1 compare to v2
+
+- Trace 1: 599bb9649e8b106c9e221e7d089ebc75 v1 | field_accuracy = 0.67 | Priority = P2
+
+![alt text](../../submission/evidence/cp4-trace-v1.png)
+
+- Trace 1 v2 field_accuracy = 1 | Priority = P1
+
+![alt text](../../submission/evidence/cp4-trace-v1-vs-v2.png)
+
+
