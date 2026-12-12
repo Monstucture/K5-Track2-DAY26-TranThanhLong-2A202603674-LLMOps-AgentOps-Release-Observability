@@ -18,4 +18,14 @@
 ![alt text](cp1-trace-score.png)
 
 ## CP2
+### Version 1
+
+![alt text](cp2-langfuse-filter-v1.png)
+
+### 2 trace 
+
+Trace 1: 599bb9649e8b106c9e221e7d089ebc75
+Trace 2: a942ac686ee07e783bd97ba8c67a9989
+
+## CP3
 
